@@ -1,4 +1,4 @@
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+﻿import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
 import {
   Users,
@@ -123,7 +123,7 @@ export default function DashboardPage() {
                 <div className="flex items-center justify-between border-b pb-4">
                   <div>
                     <div className="font-medium">Payment issue with subscription</div>
-                    <div className="text-sm text-muted-foreground">John Doe • 2 hours ago</div>
+                    <div className="text-sm text-muted-foreground">John Doe â€¢ 2 hours ago</div>
                   </div>
                   <div className="flex items-center gap-2">
                     <div className="px-2 py-1 rounded-full bg-red-100 text-red-800 text-xs font-medium flex items-center">
@@ -136,7 +136,7 @@ export default function DashboardPage() {
                 <div className="flex items-center justify-between border-b pb-4">
                   <div>
                     <div className="font-medium">Can&apos;t access account after password reset</div>
-                    <div className="text-sm text-muted-foreground">Jane Smith • 5 hours ago</div>
+                    <div className="text-sm text-muted-foreground">Jane Smith â€¢ 5 hours ago</div>
                   </div>
                   <div className="flex items-center gap-2">
                     <div className="px-2 py-1 rounded-full bg-yellow-100 text-yellow-800 text-xs font-medium flex items-center">
@@ -149,7 +149,7 @@ export default function DashboardPage() {
                 <div className="flex items-center justify-between">
                   <div>
                     <div className="font-medium">Feature request: Dark mode</div>
-                    <div className="text-sm text-muted-foreground">Mike Johnson • 1 day ago</div>
+                    <div className="text-sm text-muted-foreground">Mike Johnson â€¢ 1 day ago</div>
                   </div>
                   <div className="flex items-center gap-2">
                     <div className="px-2 py-1 rounded-full bg-green-100 text-green-800 text-xs font-medium flex items-center">
@@ -276,4 +276,7 @@ export default function DashboardPage() {
     </div>
   )
 }
+
+
+// Analytics module initialized
 

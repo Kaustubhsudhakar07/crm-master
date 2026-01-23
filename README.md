@@ -1,4 +1,4 @@
-# CRM & FAQ Solution for Contact Centers
+﻿# CRM & FAQ Solution for Contact Centers
 
 A comprehensive Customer Relationship Management (CRM) solution designed specifically for contact centers, with integrated FAQ management capabilities. This project was developed as part of an internship program.
 
@@ -73,22 +73,22 @@ This CRM solution provides tools for managing customer contacts, tracking suppor
 
 ```plaintext
 crm-solution/
-├── frontend/                # Next.js frontend application
-│   ├── app/                 # Next.js app directory
-│   ├── components/          # Reusable React components
-│   ├── public/              # Static assets
-│   └── ...
-├── backend/                 # Spring Boot backend application
-│   ├── src/
-│   │   ├── main/java/com/crm/
-│   │   │   ├── config/      # Configuration classes
-│   │   │   ├── controller/  # REST controllers
-│   │   │   ├── model/       # Entity classes
-│   │   │   ├── repository/  # Data repositories
-│   │   │   ├── service/     # Business logic
-│   │   └── resources/       # Application properties, etc.
-│   └── ...
-└── database/                # Database scripts and migrations
+â”œâ”€â”€ frontend/                # Next.js frontend application
+â”‚   â”œâ”€â”€ app/                 # Next.js app directory
+â”‚   â”œâ”€â”€ components/          # Reusable React components
+â”‚   â”œâ”€â”€ public/              # Static assets
+â”‚   â””â”€â”€ ...
+â”œâ”€â”€ backend/                 # Spring Boot backend application
+â”‚   â”œâ”€â”€ src/
+â”‚   â”‚   â”œâ”€â”€ main/java/com/crm/
+â”‚   â”‚   â”‚   â”œâ”€â”€ config/      # Configuration classes
+â”‚   â”‚   â”‚   â”œâ”€â”€ controller/  # REST controllers
+â”‚   â”‚   â”‚   â”œâ”€â”€ model/       # Entity classes
+â”‚   â”‚   â”‚   â”œâ”€â”€ repository/  # Data repositories
+â”‚   â”‚   â”‚   â”œâ”€â”€ service/     # Business logic
+â”‚   â”‚   â””â”€â”€ resources/       # Application properties, etc.
+â”‚   â””â”€â”€ ...
+â””â”€â”€ database/                # Database scripts and migrations
 ```
 
 ## Installation
@@ -226,4 +226,7 @@ sequenceDiagram
 
 Contributions are welcome! Feel free to submit a pull request or open an issue.
 
+
+
+<!-- CRM Documentation -->
 

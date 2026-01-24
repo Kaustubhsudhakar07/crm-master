@@ -1,4 +1,4 @@
-import { GoogleGenerativeAI } from "@google/generative-ai";
+﻿import { GoogleGenerativeAI } from "@google/generative-ai";
 import { NextRequest, NextResponse } from "next/server";
 
 // Initialize the API with your key
@@ -30,3 +30,5 @@ export async function POST(request: NextRequest) {
     );
   }
 }
+// Chat API v1.0
+

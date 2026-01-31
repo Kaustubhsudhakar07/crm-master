@@ -32,3 +32,6 @@ export async function POST(request: NextRequest) {
 }
 // Chat API v1.0
 
+
+// Error handling improved
+

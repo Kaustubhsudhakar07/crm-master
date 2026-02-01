@@ -35,3 +35,6 @@ export async function POST(request: NextRequest) {
 
 // Error handling improved
 
+
+// Rate limit docs
+

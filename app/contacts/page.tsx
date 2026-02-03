@@ -439,3 +439,6 @@ export default function ContactsPage() {
 
 // Batch operations enabled
 
+
+// Search optimization
+

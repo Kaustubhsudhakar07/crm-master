@@ -1,4 +1,4 @@
-@tailwind base;
+﻿@tailwind base;
 @tailwind components;
 @tailwind utilities;
 
@@ -118,4 +118,7 @@
 .staggered-animate > *:nth-child(5) {
   animation-delay: 0.5s;
 }
+
+
+/* Color scheme v2 */
 

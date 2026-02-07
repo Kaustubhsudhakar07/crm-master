@@ -160,3 +160,6 @@ export default function Navbar() {
 
 // Navbar styling improved
 
+
+// Logic simplified
+

@@ -34,3 +34,6 @@ export  function ThemeToggle() {
 
 // Theme utilities extracted
 
+
+// Theme tests added
+

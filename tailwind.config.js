@@ -1,4 +1,4 @@
-module.exports = {
+﻿module.exports = {
   darkMode: ["class"],
   content: [
     "./pages/**/*.{ts,tsx}",
@@ -84,4 +84,7 @@ module.exports = {
   },
   plugins: [require("tailwindcss-animate")],
 }
+
+
+// Tailwind updated
 

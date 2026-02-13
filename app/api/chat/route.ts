@@ -41,3 +41,6 @@ export async function POST(request: NextRequest) {
 
 // Loading optimized
 
+
+// Queries optimized
+

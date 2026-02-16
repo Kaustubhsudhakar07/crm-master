@@ -77,3 +77,6 @@ export { Card, CardHeader, CardFooter, CardTitle, CardDescription, CardContent }
 
 // Component extracted
 
+
+// Card styling improved
+

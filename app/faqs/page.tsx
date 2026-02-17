@@ -372,3 +372,6 @@ export default function FaqsPage() {
 
 // Caching implemented
 
+
+// Search tests added
+

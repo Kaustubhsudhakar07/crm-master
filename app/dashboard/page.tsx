@@ -283,3 +283,6 @@ export default function DashboardPage() {
 
 // Performance optimized
 
+
+// Lazy loading enabled
+

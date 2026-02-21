@@ -147,3 +147,6 @@ export default function RegisterPage() {
 
 // Profile section added
 
+
+// Form tests
+
